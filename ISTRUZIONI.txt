@@ -1,0 +1,36 @@
+CONVERTITORE HEIC → PNG UNIVERSALE
+===================================
+
+INSTALLAZIONE:
+
+🍎 MAC/LINUX:
+1. Apri Terminal
+2. Vai nella cartella: cd ~/Desktop/HEICtoPNG  
+3. Esegui: ./setup.sh
+4. Usa: ./run.sh file.heic
+
+🪟 WINDOWS:
+1. Apri Prompt dei comandi (cmd)
+2. Vai nella cartella: cd C:\Users\%USERNAME%\Desktop\HEICtoPNG
+3. Esegui: setup.bat
+4. Usa: run.bat file.heic
+
+USO:
+
+Singolo file:
+- Mac/Linux: ./run.sh foto.heic
+- Windows: run.bat foto.heic
+
+Cartella intera:
+- Mac/Linux: ./run.sh /path/cartella --batch
+- Windows: run.bat C:\path\cartella --batch
+
+Con output personalizzato:
+- Mac/Linux: ./run.sh foto.heic -o output.png
+- Windows: run.bat foto.heic -o output.png
+
+TRASCINAMENTO FILE:
+- Trascina il file HEIC nel terminale dopo aver scritto il comando base
+- Premi Invio
+
+Il programma mantiene la qualità originale e funziona su tutti i sistemi operativi!
