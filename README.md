@@ -21,7 +21,7 @@ A cross-platform Python tool to convert HEIC/HEIF images to PNG format while mai
 
 #### 🍎 macOS / 🐧 Linux
 ```bash
-git clone https://github.com/yourusername/HEICtoPNG.git
+git clone https://github.com/Aliexpress2401/HEICtoPNG.git
 cd HEICtoPNG
 chmod +x setup.sh
 ./setup.sh
@@ -29,7 +29,7 @@ chmod +x setup.sh
 
 #### 🪟 Windows
 ```cmd
-git clone https://github.com/yourusername/HEICtoPNG.git
+git clone https://github.com/Aliexpress2401/HEICtoPNG.git
 cd HEICtoPNG
 setup.bat
 ```
@@ -209,24 +209,11 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## 🙏 Acknowledgments
 
 - [Pillow](https://pillow.readthedocs.io/) - Python Imaging Library
 - [pillow-heif](https://github.com/bigcat88/pillow_heif) - HEIF support for Pillow
 - Apple for creating the HEIC format (even though it's sometimes a pain to work with 😄)
 
-## 📞 Support
-
-If you encounter any issues or have questions:
-
-1. Check the [Troubleshooting](#-troubleshooting) section
-2. Open an issue on GitHub
-3. Make sure to include your operating system and Python version
-
----
 
 **Made with ❤️ for everyone who's tired of HEIC files not opening everywhere!**# HEIC-to-PNG
